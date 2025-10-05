@@ -5,25 +5,6 @@ import java.util.function.BiFunction;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 
-/* О себе
-* I курс
-*  - С++, ООП, Структуры данных
-*  - LDAP, C#
-* II курс
-*  - C# (WinForm)
-*  - React (JS, HTML, CSS)
-*  - DevOps (Linux, Git, ssh)
-*  - UtilitaPDF
-* III курс
-*  - курс по Java
-*  - VPS
-*  - Си для Atmega16
-*  - БД PostgresSQL (JDBC, R2DBC), ClickHouse, Scala (со скриптами py в юпитер)
-*  - Chgzabor
-*  - Исток
-*
-* https://github.com/lectorem-dev */
-
 public class _Memo {
     public static void main(String[] args) {
         // Создаем Scanner для ввода данных с консоли
@@ -91,6 +72,14 @@ public class _Memo {
         // } finally {
         //     код, который выполнится в любом случае
         // }
+
+
+        /*
+         * Дана последовательность целых чисел.
+         * Необходимо найти минимально возможное произведение пары элементов последовательности
+         * (пара - два каких-то элемента, не обязательно подряд идущие).
+         * Например, для последовательности чисел 9 4 2 5 3 ответ будет 6.
+         */
 
         mapExample();     // Пример работы с мап
         hashMapExample(); // Произвольный порядок элементов так как хешируется

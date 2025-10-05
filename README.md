@@ -118,8 +118,34 @@
 
 [TwoHorses](https://coderun.yandex.ru/problem/two-horses) - Два коня
 
-## Яндекс, тренеровка по алгоритмам (разминка)
+## Яндекс, тренировка по алгоритмам (разминка)
 
 [SortingReverseOrder](https://coderun.yandex.ru/problem/sorting-reverse-order/description) - Сортировка положительных чисел в обратном порядке
 
 [MergeJsons2](https://coderun.yandex.ru/problem/merge-jsons-2) - Опять JSON’ы перекладывать
+
+# Тренировки по алгоритмам 8.0 от Яндекса
+
+![yandex-logo](doc/yandex-logo.png)
+
+## Темы 1-2 (Тестирование и особые случаи. Множества и словари)
+
+[A. Делёж грибов](src/main/java/ru/ya/training/MushroomDivision.java)
+
+[B. Мамины поручения](src/main/java/ru/ya/training/MomsErrands.java)
+
+[C. Кибербезопасность](src/main/java/ru/ya/training/Cybersecurity.java)
+
+[D. Отборочный контест](src/main/java/ru/ya/training/QualifyingContest.java)
+
+[E. Табло с инкрементом](src/main/java/ru/ya/training/ScoreboardIncrement.java)
+
+[F. Плюсы, минусы и вопросы](src/main/java/ru/ya/training/ProsConsQuestions.java)
+
+[G. Пять подряд](src/main/java/ru/ya/training/FiveInRow.java)
+
+[H. Разрезанная строка](src/main/java/ru/ya/training/SplitLine.java)
+
+[I. Новые ПДД*](src/main/java/ru/ya/training/NewTrafficRegulations.java)
+
+[J. Листы и вью*](src/main/java/ru/ya/training/FigonInterpreter.java)
