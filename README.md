@@ -128,24 +128,28 @@
 
 ![yandex-logo](doc/yandex-logo.png)
 
-## Темы 1-2 (Тестирование и особые случаи. Множества и словари)
+## Темы 1-2: Тестирование и особые случаи. Множества и словари.
 
-[A. Делёж грибов](src/main/java/ru/ya/training/MushroomDivision.java)
+[A. Делёж грибов](src/main/java/ru/ya/training/topic_1_2/MushroomDivision.java)
 
-[B. Мамины поручения](src/main/java/ru/ya/training/MomsErrands.java)
+[B. Мамины поручения](src/main/java/ru/ya/training/topic_1_2/MomsErrands.java)
 
-[C. Кибербезопасность](src/main/java/ru/ya/training/Cybersecurity.java)
+[C. Кибербезопасность](src/main/java/ru/ya/training/topic_1_2/Cybersecurity.java)
 
-[D. Отборочный контест](src/main/java/ru/ya/training/QualifyingContest.java)
+[D. Отборочный контест](src/main/java/ru/ya/training/topic_1_2/QualifyingContest.java)
 
-[E. Табло с инкрементом](src/main/java/ru/ya/training/ScoreboardIncrement.java)
+[E. Табло с инкрементом](src/main/java/ru/ya/training/topic_1_2/ScoreboardIncrement.java)
 
-[F. Плюсы, минусы и вопросы](src/main/java/ru/ya/training/ProsConsQuestions.java)
+[F. Плюсы, минусы и вопросы](src/main/java/ru/ya/training/topic_1_2/ProsConsQuestions.java)
 
-[G. Пять подряд](src/main/java/ru/ya/training/FiveInRow.java)
+[G. Пять подряд](src/main/java/ru/ya/training/topic_1_2/FiveInRow.java)
 
-[H. Разрезанная строка](src/main/java/ru/ya/training/SplitLine.java)
+[H. Разрезанная строка](src/main/java/ru/ya/training/topic_1_2/SplitLine.java)
 
-[I. Новые ПДД*](src/main/java/ru/ya/training/NewTrafficRegulations.java)
+[I. Новые ПДД*](src/main/java/ru/ya/training/topic_1_2/NewTrafficRegulations.java)
 
-[J. Листы и вью*](src/main/java/ru/ya/training/FigonInterpreter.java)
+[J. Листы и вью*](src/main/java/ru/ya/training/topic_1_2/FigonInterpreter.java)
+
+## Тема 3-4: Одномерное динамическое программирование. Двумерное динамическое программирование.
+
+[A. Мячик на лесенке](src/main/java/ru/ya/training/topic_3_4/BallOnLadder.java)
