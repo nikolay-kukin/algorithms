@@ -156,4 +156,8 @@
 
 [B. Поход](src/main/java/ru/ya/training/topic_3_4/Hike.java)
 
+C
+
 [D. Словарь](src/main/java/ru/ya/training/topic_3_4/Dictionary.java) (Через DFS граф с backtracking)
+
+[E. Башня](src/main/java/ru/ya/training/topic_3_4/Tower.java)
