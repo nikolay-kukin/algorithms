@@ -1,4 +1,4 @@
-package ru.ya.training;
+package ru.ya.training.topic_1_2;
 
 import java.util.*;
 
