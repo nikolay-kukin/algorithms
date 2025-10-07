@@ -155,3 +155,5 @@
 [A. Мячик на лесенке](src/main/java/ru/ya/training/topic_3_4/BallOnLadder.java)
 
 [B. Поход](src/main/java/ru/ya/training/topic_3_4/Hike.java)
+
+[D. Словарь](src/main/java/ru/ya/training/topic_3_4/Dictionary.java) (Через DFS граф с backtracking)
