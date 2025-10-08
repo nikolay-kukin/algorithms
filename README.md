@@ -126,6 +126,8 @@
 
 # Тренировки по алгоритмам 8.0 от Яндекса
 
+https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-tabs
+
 ![yandex-logo](doc/yandex-logo.png)
 
 ## Темы 1-2: Тестирование и особые случаи. Множества и словари.
@@ -156,8 +158,18 @@
 
 [B. Поход](src/main/java/ru/ya/training/topic_3_4/Hike.java)
 
-C
+C. Расписание для взвешенных интервалов*
 
 [D. Словарь](src/main/java/ru/ya/training/topic_3_4/Dictionary.java) (Через DFS граф с backtracking)
 
 [E. Башня](src/main/java/ru/ya/training/topic_3_4/Tower.java)
+
+[F. Сбор монеток](src/main/java/ru/ya/training/topic_3_4/CollectingCoins.java)
+
+G. Лесенки
+
+H. Игра со спичками
+
+I. Цепочка в таблице*
+
+J. Маскарад
