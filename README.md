@@ -166,7 +166,7 @@ C. Расписание для взвешенных интервалов*
 
 [F. Сбор монеток](src/main/java/ru/ya/training/topic_3_4/CollectingCoins.java)
 
-G. Лесенки
+[G. Лесенки](src/main/java/ru/ya/training/topic_3_4/Ladders.java)
 
 H. Игра со спичками
 
