@@ -172,4 +172,4 @@ C. Расписание для взвешенных интервалов*
 
 I. Цепочка в таблице*
 
-J. Маскарад
+[J. Маскарад](src/main/java/ru/ya/training/topic_3_4/Masquerade.java)
