@@ -158,7 +158,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [B. Поход](src/main/java/ru/ya/training/topic_3_4/Hike.java)
 
-C. Расписание для взвешенных интервалов*
+[C. Расписание для взвешенных интервалов*](src/main/java/ru/ya/training/topic_3_4/ScheduleWeightedIntervals.java)
 
 [D. Словарь](src/main/java/ru/ya/training/topic_3_4/Dictionary.java) (Через DFS граф с backtracking)
 
