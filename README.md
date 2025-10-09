@@ -170,6 +170,6 @@ C. Расписание для взвешенных интервалов*
 
 [H. Игра со спичками](src/main/java/ru/ya/training/topic_3_4/PlayingMatches.java)
 
-I. Цепочка в таблице*
+[I. Цепочка в таблице*](src/main/java/ru/ya/training/topic_3_4/ChainInTable.java)
 
 [J. Маскарад](src/main/java/ru/ya/training/topic_3_4/Masquerade.java)
