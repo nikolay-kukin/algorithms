@@ -168,7 +168,7 @@ C. Расписание для взвешенных интервалов*
 
 [G. Лесенки](src/main/java/ru/ya/training/topic_3_4/Ladders.java)
 
-H. Игра со спичками
+[H. Игра со спичками](src/main/java/ru/ya/training/topic_3_4/PlayingMatches.java)
 
 I. Цепочка в таблице*
 
