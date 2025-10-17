@@ -173,3 +173,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [I. Цепочка в таблице*](src/main/java/ru/ya/training/topic_3_4/ChainInTable.java)
 
 [J. Маскарад](src/main/java/ru/ya/training/topic_3_4/Masquerade.java)
+
+## Тема 5-6: Деревья. Бинарный поиск.
+
+[A. Полка раздора](src/main/java/ru/ya/training/topic_5_6/ShelfDiscord.java)
