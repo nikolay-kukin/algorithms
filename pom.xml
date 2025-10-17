@@ -16,6 +16,14 @@
             <version>1.1.1</version>
         </dependency>
 
+        <!-- Для задачи CatalogImporter -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <version>42.7.7</version>
+        </dependency>
+
+
         <!-- Явное указание junit для json-simple чтобы избежать транзитивную зависимость -->
         <dependency>
             <groupId>junit</groupId>
