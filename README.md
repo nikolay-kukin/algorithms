@@ -185,3 +185,5 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [D. Обмен валюты](src/main/java/ru/ya/training/topic_5_6/CurrencyExchange.java)
 
 [E. Феодальная реформа](src/main/java/ru/ya/training/topic_5_6/FeudalReform.java)
+
+[F. Предок](src/main/java/ru/ya/training/topic_5_6/Ancestor.java)
