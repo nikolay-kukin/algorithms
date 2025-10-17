@@ -183,3 +183,5 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [C. Рекламное объявление](src/main/java/ru/ya/training/topic_5_6/TheAdvertisement.java)
 
 [D. Обмен валюты](src/main/java/ru/ya/training/topic_5_6/CurrencyExchange.java)
+
+[E. Феодальная реформа](src/main/java/ru/ya/training/topic_5_6/FeudalReform.java)
