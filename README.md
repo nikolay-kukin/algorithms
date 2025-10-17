@@ -181,3 +181,5 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [B. Из тупика в тупик](src/main/java/ru/ya/training/topic_5_6/FromDeadEndToDeadEnd.java)
 
 [C. Рекламное объявление](src/main/java/ru/ya/training/topic_5_6/TheAdvertisement.java)
+
+[D. Обмен валюты](src/main/java/ru/ya/training/topic_5_6/CurrencyExchange.java)
