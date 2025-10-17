@@ -178,4 +178,6 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [A. Полка раздора](src/main/java/ru/ya/training/topic_5_6/ShelfDiscord.java)
 
-[B. Из тупика в тупик](src/main/java/ru/ya/training/topic_5_6/ShelfDiscord.java)
+[B. Из тупика в тупик](src/main/java/ru/ya/training/topic_5_6/FromDeadEndToDeadEnd.java)
+
+[C. Рекламное объявление](src/main/java/ru/ya/training/topic_5_6/TheAdvertisement.java)
