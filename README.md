@@ -189,3 +189,5 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [F. Предок](src/main/java/ru/ya/training/topic_5_6/Ancestor.java)
 
 [G. Суперструнная гравитация](src/main/java/ru/ya/training/topic_5_6/SuperstringGravity.java)
+
+[H. Пункт выдачи](src/main/java/ru/ya/training/topic_5_6/PickupPoint.java)
