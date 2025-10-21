@@ -204,7 +204,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [С. Очередь из кандидатов](src/main/java/ru/ya/training/topic_7_8/QueueCandidates.java)
 
-[О. Победила Дружба](src/main/java/ru/ya/training/topic_7_8/-.java)
+[D. Победила Дружба](src/main/java/ru/ya/training/topic_7_8/FriendshipWon.java)
 
 [Е. Ремонт выбоин](src/main/java/ru/ya/training/topic_7_8/-.java)
 
