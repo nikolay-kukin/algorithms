@@ -212,7 +212,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [G. Планирование сериала](src/main/java/ru/ya/training/topic_7_8/SeriesPlanning.java)
 
-[Н. Премии от начальника](src/main/java/ru/ya/training/topic_7_8/-.java)
+[Н. Премии от начальника](src/main/java/ru/ya/training/topic_7_8/Bonuses.java)
 
 [I. Транспарант](src/main/java/ru/ya/training/topic_7_8/-.java)
 
