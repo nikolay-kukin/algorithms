@@ -192,4 +192,6 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [H. Пункт выдачи](src/main/java/ru/ya/training/topic_5_6/PickupPoint.java)
 
+[I. Дерево разбора](src/main/java/ru/ya/training/topic_5_6/ParsingTree.java)
+
 [J. Запись на собеседование](src/main/java/ru/ya/training/topic_5_6/InterviewScheduling.java)
