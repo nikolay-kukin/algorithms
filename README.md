@@ -210,7 +210,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [F. Железнодорожный переезд](src/main/java/ru/ya/training/topic_7_8/RailwayCrossing.java) //TODO: решить
 
-[G. Планирование сериала](src/main/java/ru/ya/training/topic_7_8/-.java)
+[G. Планирование сериала](src/main/java/ru/ya/training/topic_7_8/SeriesPlanning.java)
 
 [Н. Премии от начальника](src/main/java/ru/ya/training/topic_7_8/-.java)
 
