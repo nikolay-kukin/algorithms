@@ -200,7 +200,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [А. Рейсы между офисами](src/main/java/ru/ya/training/topic_7_8/FlightsBetweenOffices.java)
 
-[В. Транспортные налоги](src/main/java/ru/ya/training/topic_7_8/TransportationTaxes.java) //TODO: решить
+[В. Транспортные налоги](src/main/java/ru/ya/training/topic_7_8/TransportationTaxes.java)
 
 [С. Очередь из кандидатов](src/main/java/ru/ya/training/topic_7_8/QueueCandidates.java)
 
@@ -208,12 +208,12 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [Е. Ремонт выбоин](src/main/java/ru/ya/training/topic_7_8/PotholeRepair.java)
 
-[F. Железнодорожный переезд](src/main/java/ru/ya/training/topic_7_8/RailwayCrossing.java) //TODO: решить
+[F. Железнодорожный переезд](src/main/java/ru/ya/training/topic_7_8/RailwayCrossing.java)
 
 [G. Планирование сериала](src/main/java/ru/ya/training/topic_7_8/SeriesPlanning.java)
 
 [Н. Премии от начальника](src/main/java/ru/ya/training/topic_7_8/Bonuses.java)
 
-[I. Транспарант](src/main/java/ru/ya/training/topic_7_8/-.java)
+[I. Транспарант](src/main/java/ru/ya/training/topic_7_8/Banner.java)
 
-[Ј. Автоспорт](src/main/java/ru/ya/training/topic_7_8/-.java)
+[Ј. Автоспорт](src/main/java/ru/ya/training/topic_7_8/Motorsport.java)
