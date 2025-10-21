@@ -1,5 +1,9 @@
 package ru.ya.training.topic_7_8;
 
+/*
+* I. Транспарант
+* */
+
 import java.util.*;
 import java.io.*;
 
