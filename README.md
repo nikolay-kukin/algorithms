@@ -206,7 +206,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [D. Победила Дружба](src/main/java/ru/ya/training/topic_7_8/FriendshipWon.java)
 
-[Е. Ремонт выбоин](src/main/java/ru/ya/training/topic_7_8/-.java)
+[Е. Ремонт выбоин](src/main/java/ru/ya/training/topic_7_8/PotholeRepair.java)
 
 [F. Железнодорожный переезд](src/main/java/ru/ya/training/topic_7_8/-.java)
 
