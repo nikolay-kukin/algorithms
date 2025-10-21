@@ -152,7 +152,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [J. Листы и вью*](src/main/java/ru/ya/training/topic_1_2/FigonInterpreter.java)
 
-## Тема 3-4: Одномерное динамическое программирование. Двумерное динамическое программирование.
+## Темы 3-4: Одномерное динамическое программирование. Двумерное динамическое программирование.
 
 [A. Мячик на лесенке](src/main/java/ru/ya/training/topic_3_4/BallOnLadder.java)
 
@@ -174,7 +174,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [J. Маскарад](src/main/java/ru/ya/training/topic_3_4/Masquerade.java)
 
-## Тема 5-6: Деревья. Бинарный поиск.
+## Темы 5-6: Деревья. Бинарный поиск.
 
 [A. Полка раздора](src/main/java/ru/ya/training/topic_5_6/ShelfDiscord.java)
 
@@ -195,3 +195,25 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 [I. Дерево разбора](src/main/java/ru/ya/training/topic_5_6/ParsingTree.java)
 
 [J. Запись на собеседование](src/main/java/ru/ya/training/topic_5_6/InterviewScheduling.java)
+
+## Темы 7-8: Префиксные суммы и два указателя. Сортировка событий.
+
+[А. Рейсы между офисами](src/main/java/ru/ya/training/topic_7_8/FlightsBetweenOffices.java)
+
+[В. Транспортные налоги](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[С. Очередь из кандидатов](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[О. Победила Дружба](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[Е. Ремонт выбоин](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[F. Железнодорожный переезд](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[G. Планирование сериала](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[Н. Премии от начальника](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[I. Транспарант](src/main/java/ru/ya/training/topic_7_8/-.java)
+
+[Ј. Автоспорт](src/main/java/ru/ya/training/topic_7_8/-.java)
