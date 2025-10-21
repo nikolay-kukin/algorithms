@@ -202,7 +202,7 @@ https://yandex.ru/yaintern/training/algorithm-training#programs__custom-without-
 
 [В. Транспортные налоги](src/main/java/ru/ya/training/topic_7_8/-.java)
 
-[С. Очередь из кандидатов](src/main/java/ru/ya/training/topic_7_8/-.java)
+[С. Очередь из кандидатов](src/main/java/ru/ya/training/topic_7_8/QueueCandidates.java)
 
 [О. Победила Дружба](src/main/java/ru/ya/training/topic_7_8/-.java)
 
